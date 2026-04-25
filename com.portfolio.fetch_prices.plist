@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.portfolio.fetch_prices</string>
+
+    <!-- python3 のフルパスは `which python3` で確認して YOUR_PYTHON3 を置換 -->
+    <!-- Mac mini M4 (Homebrew) の場合: /opt/homebrew/bin/python3 -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>YOUR_PYTHON3</string>
+        <string>/Users/YOUR_USERNAME/portfolio_tracker/fetch_prices.py</string>
+    </array>
+
+    <!-- 毎日 18:00 に実行 -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>18</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/YOUR_USERNAME/portfolio_tracker/fetch_prices.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/YOUR_USERNAME/portfolio_tracker/fetch_prices.log</string>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/YOUR_USERNAME/portfolio_tracker</string>
+</dict>
+</plist>
