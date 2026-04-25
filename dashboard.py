@@ -140,7 +140,7 @@ with col_r:
             "損益(¥)":   "{:+,.0f}",
             "損益率(%)": "{:+.2f}",
         })
-        .applymap(
+        .map(
             lambda v: "color: green" if isinstance(v, float) and v > 0
                       else ("color: red" if isinstance(v, float) and v < 0 else ""),
             subset=["損益(¥)", "損益率(%)"],
